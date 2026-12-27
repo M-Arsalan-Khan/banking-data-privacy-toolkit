@@ -59,8 +59,8 @@ Total values masked: 17
 
 No `pip install` needed. You only need Python 3.8+.
 
-```bash
-git clone https://github.com/YOUR-USERNAME/banking-data-privacy-toolkit.git
+```bash[
+git clone https://github.com/M-Arsalan-Khan/banking-data-privacy-toolkit
 cd banking-data-privacy-toolkit
 python3 --version
 ```
@@ -125,13 +125,6 @@ banking-data-privacy-toolkit/
 ├── LICENSE
 └── README.md
 ```
-
-## Roadmap — 1 Project Per Week
-
-- [x] **Week 1:** Banking Data Privacy Toolkit (this project)
-- [ ] **Week 2:** Branch Transactions Dashboard — Excel/Python charts from sample data
-- [ ] **Week 3:** ATM Cash Tracker — loaded / dispensed / remaining (sample data)
-- [ ] **Week 4:** Branch Operations Checklist Generator (PDF/CSV report)
 
 ## Author
 
