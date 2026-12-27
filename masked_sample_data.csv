@@ -1,0 +1,4 @@
+customer_id,name,cnic,phone,email,account_number,iban,notes
+C001,Customer One,*****-****567-1,****-***4567,c***@example.com,********9012,********************6702,Called about debit card ****-****-****-1111
+C002,Customer Two,*****-****543-2,+** *** ***4321,c***@example.com,********1098,********************3210,CNIC without dashes *********5432 and phone ****-***4321
+C003,Customer Three,*********5671,****-***1234,h***@example.com,********7777,No issues reported

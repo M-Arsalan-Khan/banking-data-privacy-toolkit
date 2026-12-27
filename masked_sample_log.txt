@@ -1,0 +1,3 @@
+2026-01-15 Customer CNIC *****-****567-1 called from ****-***4567
+2026-01-15 Email c***@example.com reported a failed transaction
+2026-01-16 Account ********9012 IBAN ********************6702 verified

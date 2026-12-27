@@ -1,0 +1,4 @@
+customer_id,name,cnic,phone,email,account_number,iban,notes
+C001,Customer One,35202-1234567-1,0300-1234567,customer.one@example.com,123456789012,PK36SCBL0000001123456702,"Called about debit card 4111-1111-1111-1111"
+C002,Customer Two,61101-9876543-2,+92 321 7654321,customer.two@example.com,987654321098,PK36SCBL0000009876543210,"CNIC without dashes 6110198765432 and phone 0321-7654321"
+C003,Customer Three,3520212345671,0321-5551234,hello.three@example.com,555566667777,"No issues reported"
